@@ -34,18 +34,18 @@ pip 9.0.3 from /usr/local/lib/python3.6/site-packages (python 3.6)
 ```
   - 注意：Python3のコマンドがpython3やpython3.6などになっている場合があります
   - 注意：Python3用pipがpip3になっている場合があります
-4. パッケージをインストールします。
+5. パッケージをインストールします。
 ```shell-session
 $ pip install -r requirements.txt
 ```
   - 注意：4で確認したpipコマンドを使います
   - 注意：sudoが必要な場合もあります
-5. test.pyを走らせて動作確認
+6. test.pyを走らせて動作確認
 ```shell-session
 $ python test.py
 natto-py OK
 sqlite3 OK
 OK
 ```
-  - 注意：4で確認したpythonコマンドを使います
+  - 注意：4で確認したpythonコマンドを使います
   - 最後の行がOKになっていれば大丈夫です
