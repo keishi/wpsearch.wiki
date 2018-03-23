@@ -17,9 +17,9 @@ $ sudo apt-get install python3.6
 $ curl "https://bootstrap.pypa.io/get-pip.py" | sudo python3.6
 ```
 4. gitをインストールする。
-　　```shell-prompt
-　　$ sudo apt-get install git
-　　```
+```shell-prompt
+$ sudo apt-get install git
+```
 5. MeCabをインストールする。
 ```shell-prompt
 $ sudo apt-get install mecab libmecab-dev mecab-ipadic-utf8
