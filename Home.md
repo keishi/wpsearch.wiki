@@ -13,9 +13,9 @@
 - sqlite3
 
 ### OS別インストール手順
-[Windows用手順](windows用手順)
-[macOS用手順]()
-[Ubuntu用手順]()
+- [Windows](windows-prerequisite-installs)
+- [macOS](macos-prerequisite-installs)
+- [Ubuntu](ubuntu-prerequisite-installs)
 
 ## 準備手順
 
@@ -49,4 +49,3 @@ OK
 ```
   - 注意：4で確認したpythonコマンドを使います
   - 最後の行がOKになっていれば大丈夫です
-
