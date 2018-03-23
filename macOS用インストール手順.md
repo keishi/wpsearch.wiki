@@ -7,6 +7,7 @@ gitとsqlite3はデフォルトでインストールされています。
 $ brew install python
 ```
   - &#x26a0; OSにデフォルトでインストールされているのはPython 2.7です。
+  - &#x26a0; この方法で実行するとデフォルトのpythonがPython3になってしまいます。
 2. MeCabと辞書をインストールする。
 ```shell-session
 $ brew install mecab mecab-ipadic
@@ -15,7 +16,7 @@ $ brew install mecab mecab-ipadic
 ```shell-session
 $ git --version
 ```
-4. gitがインストールされていなかった場合は、以下のコマンドでインストールします。
+gitがインストールされていなかった場合は、以下のコマンドでインストールします。
 ```shell-session
 $ brew install git
 ```
