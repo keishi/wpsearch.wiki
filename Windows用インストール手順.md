@@ -2,6 +2,30 @@
 
 Windows 10を想定した手順です。
 
-1. [Mecabバイナリ](http://taku910.github.io/mecab/#download)をダウンロードする。[ダイレクトリンク](https://drive.google.com/uc?export=download&id=0B4y35FiV1wh7WElGUGt6ejlpVXc)
-2. ダウンロードしたmecab-0.996.exeを起動し、インストールする。なお、インストールする際の文字コードをutf-8にしておきます。
+1. Windows Subsystem for LinuxでUbuntuをインストールしてください。[公式手順（英語）](https://docs.microsoft.com/ja-jp/windows/wsl/install-win10)[Qiita](https://qiita.com/Brutus/items/f26af71d3cc6f50d1640)
 
+  - &#x26a0; Windows純粋のPythonを使おうとすると、MeCabの配布バイナリが32bitなのが原因で、インストールに苦労します。
+
+2. Python3.6をインストールする。コマンド名はpython3.6になります。
+```shell-prompt
+$ sudo add-apt-repository ppa:deadsnakes/ppa
+$ sudo apt-get update
+$ sudo apt-get install python3.6
+```
+3. pipをインストールする。コマンド名はpipになります。
+```shell-prompt
+$ curl "https://bootstrap.pypa.io/get-pip.py" | sudo python3.6
+```
+4. gitをインストールする。
+```shell-prompt
+$ sudo apt-get install git
+```
+5. MeCabをインストールする。
+```shell-prompt
+$ sudo apt-get install mecab libmecab-dev mecab-ipadic-utf8
+```
+5. 以下のコマンドをコピペした時に文字化けしないことを確認する
+```shell-prompt
+$ echo あいう
+```
+文字化けする場合はウィンドウのタイトルバーを右クリックし、プロパティを開きフォントをMSゴシックに変更する。
