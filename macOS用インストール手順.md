@@ -1,6 +1,6 @@
 macOS High Sierraで[HomeBrew](https://brew.sh/#install)がインストールしてある前提での手順です。
 
-gitとsqlite3はデフォルトでインストールされています。
+sqlite3はデフォルトでインストールされています。
 
 1. Python 3をHomeBrewでインストールする。コマンド名はpythonになります。
 ```shell-session
