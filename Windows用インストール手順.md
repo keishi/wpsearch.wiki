@@ -2,7 +2,9 @@
 
 Windows 10を想定した手順です。
 
-1. Windows Subsystem for LinuxでUbuntuをインストールしてください。[公式手順（英語）](https://docs.microsoft.com/ja-jp/windows/wsl/install-win10)[Qiita](https://qiita.com/Brutus/items/f26af71d3cc6f50d1640)
+1. Windows Subsystem for LinuxでUbuntuをインストールしてください。
+  - [公式手順（英語）](https://docs.microsoft.com/ja-jp/windows/wsl/install-win10)
+  - [日本語手順 Qiita](https://qiita.com/Brutus/items/f26af71d3cc6f50d1640)
 
   - &#x26a0; Windows純粋のPythonを使おうとすると、MeCabの配布バイナリが32bitなのが原因で、インストールに苦労します。
 
