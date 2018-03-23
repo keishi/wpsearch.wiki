@@ -13,9 +13,9 @@
 - sqlite3
 
 ### OS別インストール手順
-- [Windows](windows-prerequisite-installs)
-- [macOS](macos-prerequisite-installs)
-- [Ubuntu](ubuntu-prerequisite-installs)
+- [Windows](Windows用インストール手順)
+- [macOS](macOS用インストール手順)
+- [Ubuntu](Ubuntu用インストール手順)
 
 ## 準備手順
 
