@@ -2,11 +2,11 @@ macOS High Sierraで[HomeBrew](https://brew.sh/#install)がインストールし
 
 gitとsqlite3はデフォルトでインストールされています。
 
-1. Python 3をHomeBrewでインストールする。
+1. Python 3をHomeBrewでインストールする。コマンド名はpythonになります。
 ```shell-session
 $ brew install python
 ```
-  - &#x26a0; OSにデフォルトでインストールされているのはPython 2.7です。
+  - OSにデフォルトでインストールされているのはPython 2.7です。
   - &#x26a0; この方法で実行するとデフォルトのpythonがPython3になってしまいます。
 2. MeCabと辞書をインストールする。
 ```shell-session
