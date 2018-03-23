@@ -14,7 +14,7 @@ $ sudo apt-get install python3.6
 ```
 3. pipをインストールする。コマンド名はpipになります。
 ```shell-prompt
-$ curl "https://bootstrap.pypa.io/get-pip.py" | sudo python3.6
+$ curl -s "https://bootstrap.pypa.io/get-pip.py" | sudo python3.6
 ```
 4. gitをインストールする。
 ```shell-prompt
