@@ -32,7 +32,7 @@ Python 3.6.4
 $ pip -V
 pip 9.0.3 from /usr/local/lib/python3.6/site-packages (python 3.6)
 ```
-  - 注意：Python3のコマンドがpython3などになっている場合があります
+  - 注意：Python3のコマンドがpython3やpython3.6などになっている場合があります
   - 注意：Python3用pipがpip3になっている場合があります
 4. パッケージをインストールします。
 ```shell-session
