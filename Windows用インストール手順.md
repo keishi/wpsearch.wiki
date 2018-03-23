@@ -20,6 +20,10 @@ $ curl -s "https://bootstrap.pypa.io/get-pip.py" | sudo python3.6
 ```shell-prompt
 $ sudo apt-get install git
 ```
+4. sqlite3をインストールする。
+```shell-prompt
+$ sudo apt-get install sqlite3
+```
 5. MeCabをインストールする。
 ```shell-prompt
 $ sudo apt-get install mecab libmecab-dev mecab-ipadic-utf8
