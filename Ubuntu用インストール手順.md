@@ -2,21 +2,18 @@
 
 Windows 10を想定した手順です。
 
-1. Python3をインストールする。
-  - 16.04の場合：以下のコマンドを実行する。コマンド名はpython3.6になります。
+1. Python3, pipをインストールする。
+  - 16.04の場合：以下のコマンドを実行する。コマンド名はpython3.6とpipになります。
 ```shell-prompt
 $ sudo add-apt-repository ppa:deadsnakes/ppa
 $ sudo apt-get update
 $ sudo apt-get install python3.6
+$ curl -s "https://bootstrap.pypa.io/get-pip.py" | sudo python3.6
 ```
-  - 16.10以降の場合：以下のコマンドを実行する。コマンド名はpython3.6になります。
+  - 17.10以降の場合：Python3はデフォルトでインストールされています。以下のコマンドを実行する。コマンド名はpython3とpip3になります。
 ```shell-prompt
 $ sudo apt-get update
-$ sudo apt-get install python3.6
-```
-3. pipをインストールする。コマンド名はpipになります。
-```shell-prompt
-$ curl -s "https://bootstrap.pypa.io/get-pip.py" | sudo python3.6
+$ sudo apt-get install python3-pip
 ```
 4. gitをインストールする。
 ```shell-prompt
